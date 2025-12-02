@@ -1,6 +1,6 @@
 # Ad Astra
 
-A locally hosted web-based astronomical search and observability platform that connects you to the cosmos. Search across multiple professional astronomical databases, discover celestial objects, and find what's observable from your location in real-time.
+A locally hosted web-based astronomical search and observability platform that connects you to the cosmos. Search across multiple professional astronomical databases, discover celestial objects, and find what's observable from your location at a specified time.
 
 ## 🌟 Key Features
 
